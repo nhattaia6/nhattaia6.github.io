@@ -26,21 +26,23 @@ footer{margin-top:3rem;color:var(--mut);font-size:.9rem}
 <nav><a href="./">AI-Thu-vi</a><a href="privacy.html">Chính sách quyền riêng tư / Privacy Policy</a></nav>
 <h1>Chính sách quyền riêng tư</h1>
 <p>Áp dụng cho công cụ AI-Thu-vi. Cập nhật ngày 30/12/2026.</p>
-<p>AI-Thu-vi là công cụ cá nhân, dùng Dịch vụ API của YouTube để đăng video lên kênh của chính chủ kênh. Việc Google xử lý dữ liệu tuân theo <a href="http://www.google.com/policies/privacy">Chính sách quyền riêng tư của Google</a>.</p>
+<p>AI-Thu-vi là công cụ cá nhân, dùng Dịch vụ API của YouTube và API của Facebook (Meta) để đăng video lên kênh YouTube và Trang Facebook của chính chủ kênh. Việc Google xử lý dữ liệu tuân theo <a href="http://www.google.com/policies/privacy">Chính sách quyền riêng tư của Google</a>. Việc Meta xử lý dữ liệu tuân theo <a href="https://www.facebook.com/privacy/policy/">Chính sách quyền riêng tư của Meta</a>.</p>
 <h2>Dữ liệu được truy cập</h2>
 <ul>
 <li>Khóa đăng nhập (token) do Google cấp sau khi chủ kênh cho phép. Công cụ không nhận mật khẩu Google.</li>
+<li>Khóa truy cập (token) do Facebook cấp cho Trang của chủ kênh, cùng tên và mã của Trang. Công cụ không nhận mật khẩu Facebook, không đọc tin nhắn và không thu thập thông tin của người theo dõi Trang.</li>
 <li>Tệp video, tiêu đề, mô tả và chế độ hiển thị mà chủ kênh chọn để đăng.</li>
-<li>Kết quả YouTube trả về, như mã video và trạng thái tải lên.</li>
+<li>Kết quả YouTube và Facebook trả về, như mã video, đường dẫn và trạng thái tải lên.</li>
 </ul>
 <h2>Cách sử dụng</h2>
-<p>Dữ liệu chỉ dùng để đăng video lên kênh của chủ kênh và báo lại kết quả. Dữ liệu không dùng cho quảng cáo và không được bán.</p>
+<p>Dữ liệu chỉ dùng để đăng video lên kênh YouTube và Trang Facebook của chủ kênh và báo lại kết quả. Dữ liệu không dùng cho quảng cáo và không được bán.</p>
 <h2>Lưu trữ</h2>
 <p>Khóa đăng nhập và kết quả đăng được lưu trên máy tính của chủ kênh, cho đến khi chủ kênh xóa hoặc thu hồi quyền.</p>
 <h2>Chia sẻ</h2>
-<p>Video và thông tin kèm theo được gửi tới YouTube để đăng. Chủ kênh vận hành công cụ với trợ lý AI Claude của Anthropic, nên trợ lý này có thể thấy tiêu đề, mô tả, mã video và trạng thái tải lên. Công cụ chỉ gửi khóa đăng nhập tới Google. Ngoài các trường hợp này, dữ liệu không được chia sẻ cho bên nào khác.</p>
-<h2>Thu hồi quyền và xóa dữ liệu</h2>
-<p>Chủ kênh có thể thu hồi quyền bất cứ lúc nào tại <a href="https://security.google.com/settings/security/permissions">trang cài đặt bảo mật của Google</a>, và xóa dữ liệu đã lưu bằng cách xóa tệp khóa và tệp kết quả trên máy tính.</p>
+<p>Video và thông tin kèm theo được gửi tới YouTube và Facebook để đăng. Chủ kênh vận hành công cụ với trợ lý AI Claude của Anthropic, nên trợ lý này có thể thấy tiêu đề, mô tả, mã video và trạng thái tải lên. Công cụ chỉ gửi khóa của Google tới Google và khóa của Facebook tới Facebook. Ngoài các trường hợp này, dữ liệu không được chia sẻ cho bên nào khác.</p>
+<h2 id="xoa-du-lieu">Thu hồi quyền và xóa dữ liệu</h2>
+<p>Chủ kênh có thể thu hồi quyền bất cứ lúc nào tại <a href="https://security.google.com/settings/security/permissions">trang cài đặt bảo mật của Google</a> và <a href="https://www.facebook.com/settings?tab=business_tools">trang cài đặt của Facebook</a>, và xóa dữ liệu đã lưu bằng cách xóa tệp khóa và tệp kết quả trên máy tính.</p>
+<p>Để yêu cầu xóa dữ liệu liên quan đến Facebook: gỡ AI-Thu-vi trong trang cài đặt của Facebook ở trên, rồi gửi yêu cầu tại <a href="https://github.com/nhattaia6/nhattaia6.github.io/issues">trang GitHub của công cụ</a>. Khóa truy cập và kết quả đăng đã lưu trên máy tính sẽ được xóa.</p>
 <h2>Trang web này</h2>
 <p>Trang này không đặt cookie, không có quảng cáo và không có công cụ theo dõi. Trang được lưu trên GitHub Pages, nên GitHub có thể ghi lại địa chỉ IP của người truy cập vì lý do bảo mật.</p>
 <h2>Liên hệ</h2>
@@ -48,21 +50,23 @@ footer{margin-top:3rem;color:var(--mut);font-size:.9rem}
 <section class="en" lang="en">
 <h1>Privacy Policy</h1>
 <p>This policy covers the AI-Thu-vi tool. Last updated December 30, 2026.</p>
-<p>AI-Thu-vi is a personal tool that uses YouTube API Services to upload videos to the owner's own channel. Google's handling of data is covered by the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+<p>AI-Thu-vi is a personal tool that uses YouTube API Services and the Facebook (Meta) API to publish videos to the owner's own YouTube channel and Facebook Page. Google's handling of data is covered by the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>. Meta's handling of data is covered by the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</p>
 <h2>Data accessed</h2>
 <ul>
 <li>The access token Google issues after the channel owner grants permission. The tool never receives the Google password.</li>
+<li>The access token Facebook issues for the owner's Page, with the Page name and ID. The tool never receives the Facebook password, does not read messages and does not collect information about the Page's followers.</li>
 <li>The video file, title, description and visibility the owner chooses to publish.</li>
-<li>The result YouTube returns, such as the video ID and upload status.</li>
+<li>The result YouTube and Facebook return, such as the video ID, link and upload status.</li>
 </ul>
 <h2>How it is used</h2>
-<p>Data is used only to upload videos to the owner's channel and report the result. It is not used for advertising and is not sold.</p>
+<p>Data is used only to publish videos to the owner's YouTube channel and Facebook Page and report the result. It is not used for advertising and is not sold.</p>
 <h2>Storage</h2>
 <p>The token and upload results are stored on the owner's computer until the owner deletes them or revokes access.</p>
 <h2>Sharing</h2>
-<p>The video and its details are sent to YouTube for publishing. The owner operates the tool with Claude, an AI assistant by Anthropic, which may see the title, description, video ID and upload status. The tool sends the token only to Google. Apart from this, data is not shared with anyone else.</p>
-<h2>Revoking access and deleting data</h2>
-<p>The owner can revoke access at any time on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>, and can delete stored data by deleting the token and result files from the computer.</p>
+<p>The video and its details are sent to YouTube and Facebook for publishing. The owner operates the tool with Claude, an AI assistant by Anthropic, which may see the title, description, video ID and upload status. The tool sends the Google token only to Google and the Facebook token only to Facebook. Apart from this, data is not shared with anyone else.</p>
+<h2 id="data-deletion">Revoking access and deleting data</h2>
+<p>The owner can revoke access at any time on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a> and the <a href="https://www.facebook.com/settings?tab=business_tools">Facebook settings page</a>, and can delete stored data by deleting the token and result files from the computer.</p>
+<p>To request deletion of Facebook-related data: remove AI-Thu-vi on the Facebook settings page above, then send a request through the <a href="https://github.com/nhattaia6/nhattaia6.github.io/issues">tool's GitHub page</a>. The access token and publishing results stored on the computer will be deleted.</p>
 <h2>This website</h2>
 <p>This site sets no cookies and has no ads or trackers. It is hosted on GitHub Pages, so GitHub may log visitor IP addresses for security purposes.</p>
 <h2>Contact</h2>
